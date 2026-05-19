@@ -1,6 +1,5 @@
 # Core dependencies for 3D Body Scan Analysis
 numpy>=1.24.0
-open3d>=0.18.0
 
 # Point Transformer / Deep Learning (for segmentation)
 torch>=2.0.0
