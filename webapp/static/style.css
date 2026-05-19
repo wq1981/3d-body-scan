@@ -1,0 +1,234 @@
+/* 3D Body Scan Viewer — Dark theme CSS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #0d1117;
+  color: #c9d1d9;
+  overflow: hidden;
+  height: 100vh;
+}
+
+#app {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* Sidebar */
+#sidebar {
+  width: 340px;
+  min-width: 340px;
+  background: #161b22;
+  border-right: 1px solid #30363d;
+  overflow-y: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+#sidebar h2 {
+  font-size: 1.4em;
+  color: #58a6ff;
+  margin-bottom: 4px;
+}
+
+.panel {
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.panel h3 {
+  font-size: 0.95em;
+  color: #8b949e;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #21262d;
+  padding-bottom: 8px;
+}
+
+/* File input */
+#fileInput {
+  width: 100%;
+  padding: 10px;
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  color: #c9d1d9;
+  font-size: 0.9em;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+#fileInput:hover {
+  border-color: #58a6ff;
+}
+
+/* Options */
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9em;
+  cursor: pointer;
+  padding: 6px 8px;
+  border-radius: 4px;
+  transition: background 0.15s;
+}
+
+.options label:hover {
+  background: #1c2333;
+}
+
+.options input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #58a6ff;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 10px 16px;
+  background: #238636;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.95em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+  margin-bottom: 8px;
+}
+
+button:hover:not(:disabled) {
+  background: #2ea043;
+}
+
+button:disabled {
+  background: #30363d;
+  color: #8b949e;
+  cursor: not-allowed;
+}
+
+#btnResetCamera, #btnScreenshot {
+  background: #1f6feb;
+  margin-bottom: 6px;
+}
+
+#btnResetCamera:hover {
+  background: #388bfd;
+}
+
+#btnScreenshot {
+  background: #6e40c9;
+}
+
+#btnScreenshot:hover {
+  background: #8957e5;
+}
+
+/* Toggle group */
+.toggle-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.toggle-group label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9em;
+  cursor: pointer;
+}
+
+.toggle-group input[type="checkbox"] {
+  accent-color: #58a6ff;
+  width: 16px;
+  height: 16px;
+}
+
+/* Status */
+#statusText {
+  font-size: 0.9em;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+/* Info */
+#infoText {
+  font-size: 0.85em;
+  color: #8b949e;
+  line-height: 1.5;
+}
+
+/* Legend */
+#legendContent {
+  font-size: 0.85em;
+}
+
+/* Viewport */
+#viewport {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+#viewport canvas {
+  display: block;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #app {
+    flex-direction: column;
+  }
+
+  #sidebar {
+    width: 100%;
+    min-width: unset;
+    max-height: 45vh;
+    border-right: none;
+    border-bottom: 1px solid #30363d;
+  }
+
+  #viewport {
+    min-height: 55vh;
+  }
+}
+
+/* Scrollbar styling */
+#sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+#sidebar::-webkit-scrollbar-track {
+  background: #0d1117;
+}
+
+#sidebar::-webkit-scrollbar-thumb {
+  background: #30363d;
+  border-radius: 3px;
+}
+
+#sidebar::-webkit-scrollbar-thumb:hover {
+  background: #484f58;
+}

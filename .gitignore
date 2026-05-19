@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+ENV/
+
+# Large binary files (don't track)
+*.pt
+*.ckpt
+*.pth
+
+# Data / checkpoints
+HumanPartSegmentation/checkpoints/
+SegFit/ckpts/
+*checkpoints/*
+*.bin
+
+# Example PLY files (too large for git)
+*.ply
+example_data/
+test_data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Webapp sessions
+webapp/sessions/
+
+# Output files
+*_segmented.ply
+*_aligned.ply
+*_output.ply
+viz_output/
+comparison.png
+
+# Research PDFs (large)
+research/*.pdf
+
+# Database
+*.db
+*.sqlite3
